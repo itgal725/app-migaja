@@ -68,3 +68,17 @@ export async function actualizarPlatillo(id: number, cambios: Partial<Platillo>)
 
   return await respuesta.json();
 }
+
+// GET: buscar platillos por nombre o categoría
+export async function buscarPlatillos(texto: string): Promise<Platillo[]> {
+  const respuesta = await fetch(
+    armarRuta(`/platillos/search?q=${encodeURIComponent(texto)}`),
+    { cache: "no-store" }
+  );
+
+  if (!respuesta.ok) {
+    throw new Error(`Error al buscar platillos: ${respuesta.status}`);
+  }
+
+  return (await respuesta.json()) as Platillo[];
+}

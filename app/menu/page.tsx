@@ -1,5 +1,6 @@
 import { Card } from "@heroui/react";
 import { obtenerPlatillos } from "@/services/platillos-service";
+import SearchBox from "./components/SearchBox";
 
 // colores de borde para las tarjetas
 const colores = [
@@ -18,6 +19,10 @@ export default async function MenuPage() {
   return (
     <main className="p-8">
       <h1 className="text-3xl font-bold text-center mb-8">Nuestro menú</h1>
+
+      <div className="flex justify-center mb-8">
+  <SearchBox />
+</div>
 
       {/* si no hay platillos mostramos un mensaje */}
       {platillos.length === 0 && (
