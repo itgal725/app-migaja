@@ -77,7 +77,7 @@ export function PlatilloForm({ platillo }: Props) {
       <TextField
         isRequired
         name="precio"
-        defaultValue={String(platillo.precio)}
+        defaultValue={platillo.id === 0 ? "" : String(platillo.precio)}
         validate={(value) => {
           if (value.length < 1) {
             return "estas segura que cuesta cero???";
