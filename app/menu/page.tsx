@@ -21,8 +21,8 @@ export default async function MenuPage() {
       <h1 className="text-3xl font-bold text-center mb-8">Nuestro menú</h1>
 
       <div className="flex justify-center mb-8">
-  <SearchBox />
-</div>
+        <SearchBox />
+      </div>
 
       {/* si no hay platillos mostramos un mensaje */}
       {platillos.length === 0 && (
@@ -31,9 +31,9 @@ export default async function MenuPage() {
 
       {/* tarjetas de los platillos */}
       <div className="flex flex-wrap gap-6 justify-center">
-  
+
         {platillos.map((platillo, indice) => (
-         <Card key={platillo.id}className={`w-[260px] border-2 ${colores[indice % colores.length]}`}>
+          <Card key={platillo.id} className={`w-[260px] border-2 ${colores[indice % colores.length]}`}>
             {platillo.imagen && (
               <img
                 src={platillo.imagen}
@@ -45,7 +45,10 @@ export default async function MenuPage() {
             <Card.Header>
               <Card.Title>{platillo.nombre}</Card.Title>
               <Card.Description>{platillo.descripcion}</Card.Description>
-            </Card.Header>  
+              <span className="text-sm text-pink-300">{platillo.categoria}</span>
+            </Card.Header>
+
+
 
             <Card.Footer className="flex justify-between">
               <span className="font-bold text-blue-400">
