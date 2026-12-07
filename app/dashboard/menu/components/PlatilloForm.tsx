@@ -48,13 +48,13 @@ export function PlatilloForm({ platillo }: Props) {
         defaultValue={platillo.nombre}
         validate={(value) => {
           if (value.length < 3) {
-            return "Por favor ingrese un nombre válido";
+            return "No mientas eso no es platillo";
           }
           return null;
         }}
       >
         <Label>Nombre</Label>
-        <Input placeholder="Tortitas calientes" />
+        <Input placeholder="licuado de papá antonio" />
         <FieldError />
       </TextField>
 
@@ -64,13 +64,13 @@ export function PlatilloForm({ platillo }: Props) {
         defaultValue={platillo.descripcion}
         validate={(value) => {
           if (value.length < 5) {
-            return "Por favor ingrese una descripción válida";
+            return "Escribe lo que cocinaaaas";
           }
           return null;
         }}
       >
         <Label>Descripción</Label>
-        <Input placeholder="Con mantequilla y miel" />
+        <Input placeholder="Verduras saludables" />
         <FieldError />
       </TextField>
 
@@ -80,13 +80,13 @@ export function PlatilloForm({ platillo }: Props) {
         defaultValue={String(platillo.precio)}
         validate={(value) => {
           if (value.length < 1) {
-            return "Por favor ingrese un precio";
+            return "estas segura que cuesta cero???";
           }
           return null;
         }}
       >
         <Label>Precio</Label>
-        <Input placeholder="50" />
+        <Input placeholder="10" />
         <FieldError />
       </TextField>
 
@@ -96,19 +96,19 @@ export function PlatilloForm({ platillo }: Props) {
         defaultValue={platillo.categoria}
         validate={(value) => {
           if (value.length < 3) {
-            return "Por favor ingrese una categoría válida";
+            return "Eso no es un tipo de comida";
           }
           return null;
         }}
       >
         <Label>Categoría</Label>
-        <Input placeholder="Postres" />
+        <Input placeholder="Postres, guisado, bebidas" />
         <FieldError />
       </TextField>
 
       <TextField name="imagen" defaultValue={platillo.imagen || ""}>
         <Label>Imagen (link)</Label>
-        <Input placeholder="Pega el link de la imagen" />
+        <Input placeholder="Pega el link de la fotito de tu comida" />
         <FieldError />
       </TextField>
 
