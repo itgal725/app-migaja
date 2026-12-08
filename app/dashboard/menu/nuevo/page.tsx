@@ -4,14 +4,17 @@ import { PlatilloForm } from "../components/PlatilloForm";
 export default function NuevoPlatillo() {
   // datos de inicio para un platillo nuevo
   const platillo: Platillo = {
-    id: 0,
-    nombre: "",
-    descripcion: "",
-    precio: 0,
-    categoria: "",
-    imagen: "",
-    disponible: true,
-  };
+  id: 0,
+  nombre: "",
+  descripcion: "",
+  precio: 0,
+  categoria: "",
+  imagen: "",
+  disponible: true,
+  tiempo: 10,
+  porcion: 1,
+  picante: false,
+};
 
   return (
     <main className="p-8">

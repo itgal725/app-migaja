@@ -25,7 +25,7 @@ export default function SearchBox() {
       />
       <button
         onClick={handleSearch}
-        className="rounded-xl bg-pink-500 px-4 py-2 text-white font-medium"
+        className="rounded-xl bg-pi-500 px-4 py-2 text-white font-medium"
       >
         Buscar
       </button>

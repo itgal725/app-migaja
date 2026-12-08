@@ -6,4 +6,7 @@ export interface Platillo {
   categoria: string;
   imagen: string | null;
   disponible: boolean;
+  tiempo: number;
+  porcion: number;
+  picante: boolean;
 }

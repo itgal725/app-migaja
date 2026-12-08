@@ -32,7 +32,7 @@ export default async function BuscarPage({ params }: Parametros) {
             <p className="text-center mb-6">Búsqueda: {texto}</p>
 
             <div className="text-center mb-8">
-                <Link href="/menu" className="text-pink-400">
+                <Link href="/menu" className="text-pink-400" text-2xl>
                     Volver al menú
                 </Link>
             </div>
@@ -44,10 +44,9 @@ export default async function BuscarPage({ params }: Parametros) {
 
             <div className="flex flex-wrap gap-6 justify-center">
                 {platillos.map((platillo, indice) => (
-                    <Card
-                        key={platillo.id}
-                        className={`w-[260px] border-2 ${colores[indice % colores.length]}`}
-                    >
+
+                   <Link key={platillo.id} href={`/menu/${platillo.id}`}>
+  <Card className={`w-[260px] border-2 ${colores[indice % colores.length]}`}>
                         {platillo.imagen && (
                             <img
                                 src={platillo.imagen}
@@ -74,6 +73,7 @@ export default async function BuscarPage({ params }: Parametros) {
                             )}
                         </Card.Footer>
                     </Card>
+                    </Link>
                 ))}
             </div>
         </main>
