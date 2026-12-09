@@ -197,12 +197,12 @@ export function PlatilloForm({ platillo }: Props) {
         </select>
       </div>
 
-      <button className="flex gap-2">
+      <div className="flex gap-2">
         <Button type="submit">Guardar</Button>
         <Button type="reset" variant="secondary">
           Borrar
         </Button>
-      </button>
+      </div>
     </Form>
   );
 }
